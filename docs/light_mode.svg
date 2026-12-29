@@ -44,7 +44,7 @@ text, tspan {white-space: pre;}
     <tspan x="370" y="90" class="keyColor">Location</tspan>: <tspan class="valueColor">Toronto, Ontario, Canada</tspan>
     <tspan x="370" y="110" class="keyColor">University</tspan>: <tspan class="valueColor">York University</tspan><tspan class="commentColor"> #YorkU</tspan>
     <tspan x="370" y="130" class="keyColor">OS</tspan>: <tspan class="valueColor">MacOS, Ubuntu</tspan>
-    <tspan x="370" y="150" class="keyColor">Role</tspan>: <tspan class="valueColor">Software Engineering Data Trainer @ Cohere</tspan>
+    <tspan x="370" y="150" class="keyColor">Role</tspan>: <tspan class="valueColor">Software Engineer @ EvenUp</tspan>
     
     <tspan x="370" y="190" class="keyColor">Languages</tspan>.<tspan class="keyColor">Programming</tspan>: <tspan class="valueColor">Python, C++, Go</tspan>
     <tspan x="370" y="210" class="keyColor">Languages</tspan>.<tspan class="keyColor">Real</tspan>: <tspan class="valueColor">English, Kurdish, Persian, German (newbie)</tspan>
